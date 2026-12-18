@@ -6,12 +6,12 @@ Coleção de links de referência para wordlists e dicionários de senhas, volta
 
 🔗 Links de Referência
 
-Weakpass — Wordlist
+* https://weakpass.com/wordlist 
 
-KaliTut — Best Password Dictionary
+* http://www.kalitut.com/2015/12/best-password-dictionary.html
 
-WirelessHack — WPA/WPA2 Word List Dictionaries
+* https://www.wirelesshack.org/wpa-wpa2-word-list-dictionaries.html
 
-SkullSecurity Wiki — Passwords
+* https://wiki.skullsecurity.org/Passwords 
 
-Berzerk0 GitPage
+*  https://berzerk0.github.io/GitPage/
